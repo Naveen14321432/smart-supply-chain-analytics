@@ -1,0 +1,6 @@
+frontend/node_modules/
+
+venv/
+env/
+
+backend/db/

@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg:#071826;
+  --card:#0b1622;
+  --muted:#9aaec3;
+  --accent:#60a5fa;
+}
+html,body,#root{height:100%}
+body{background:var(--bg); color:#e6eef8; font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0;}
+.sidebar{width:260px; background:#071726; height:100vh; position:fixed; left:0; top:0; padding:20px; border-right:1px solid rgba(255,255,255,0.03);}
+.content{margin-left:280px; padding:28px;  /* CENTERING FIX */
+  max-width: 1200px;        /* width of dashboard */
+  margin-right: auto;       /* center horizontally */
+  margin-left: 280px; }
+.content > * {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card{background:var(--card); padding:18px; border-radius:10px; box-shadow:0 6px 20px rgba(2,6,23,0.6);}
+.btn{background:var(--accent); color:#06202b; padding:8px 12px; border-radius:8px; font-weight:600; border:none; cursor:pointer}
+.input{background:#08121a; color:#e6eef8; padding:8px; border-radius:6px; border:1px solid rgba(255,255,255,0.03)}
+.kpi{display:inline-block; min-width:180px; margin-right:12px; padding:12px; border-radius:8px; background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);}
+.table{width:100%; border-collapse:collapse}
+.table th, .table td{padding:8px; text-align:left; border-bottom:1px solid rgba(255,255,255,0.03); font-size:13px;}

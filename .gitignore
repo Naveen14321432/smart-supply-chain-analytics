@@ -4,3 +4,8 @@ venv/
 env/
 
 backend/db/
+
+# ML Models
+backend/models/*.pkl
+backend/models/*.h5
+backend/models/*.pt
